@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symptom Checker | ML Demo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <div class="logo">+</div>
+            <p class="tag">MACHINE LEARNING PROJECT</p>
+            <h1>Symptom Checker</h1>
+            <p class="subtitle">Enter your symptoms to see an educational model prediction.</p>
+        </header>
+
+        <section class="panel">
+            <form method="POST">
+                <label for="symptoms">Type your symptoms</label>
+                <textarea id="symptoms" name="symptoms" rows="3"
+                    placeholder="Example: fever, cough, body_ache" required>{{ entered }}</textarea>
+                <p class="hint">Separate each symptom with a comma. Use underscores for phrases.</p>
+                <button type="submit">Predict Possible Condition</button>
+            </form>
+
+            {% if message %}
+                <div class="message">{{ message }}</div>
+            {% endif %}
+
+            {% if prediction %}
+                <div class="result">
+                    <span class="result-label">MODEL'S POSSIBLE MATCH</span>
+                    <h2>{{ prediction }}</h2>
+                    <p>Model score: {{ confidence }}%</p>
+                    <small>This score is not the probability that you have this disease.</small>
+                </div>
+            {% endif %}
+        </section>
+
+        <section class="examples">
+            <h3>Supported symptom keywords</h3>
+            <p>fever, high_fever, mild_fever, cough, mild_cough, dry_cough, sore_throat,
+            sneezing, runny_nose, congestion, nasal_congestion, body_ache, muscle_pain,
+            chills, fatigue, headache, severe_headache, one_sided_headache, pressure_headache,
+            nausea, vomiting, diarrhea, stomach_pain, stomach_cramps, light_sensitivity,
+            sound_sensitivity, throbbing_pain, itchy_eyes, watery_eyes, itchy_nose,
+            facial_pain, pressure_around_eyes, reduced_smell, thick_nasal_discharge,
+            neck_pain, shoulder_tightness, stress.</p>
+        </section>
+
+        <footer>
+            <strong>Medical disclaimer:</strong> This is a student demonstration, not a medical
+            device or diagnostic tool. It cannot confirm or rule out a disease. Do not delay
+            medical care based on this result. Consult a qualified doctor.
+        </footer>
+    </main>
+</body>
+</html>

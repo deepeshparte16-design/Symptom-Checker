@@ -1,0 +1,29 @@
+disease,symptoms
+Common Cold,sneezing|runny_nose|sore_throat|cough
+Common Cold,sneezing|runny_nose|mild_cough|congestion
+Common Cold,sore_throat|congestion|sneezing|watery_eyes
+Common Cold,runny_nose|cough|congestion|mild_fever
+Influenza (Flu),fever|body_ache|chills|cough|fatigue
+Influenza (Flu),high_fever|headache|body_ache|fatigue|dry_cough
+Influenza (Flu),fever|chills|sore_throat|muscle_pain
+Influenza (Flu),fatigue|fever|cough|headache|chills
+Allergic Rhinitis,sneezing|itchy_eyes|runny_nose|watery_eyes
+Allergic Rhinitis,itchy_nose|sneezing|congestion|itchy_eyes
+Allergic Rhinitis,runny_nose|itchy_eyes|sneezing
+Allergic Rhinitis,watery_eyes|itchy_nose|congestion|sneezing
+Migraine,headache|nausea|light_sensitivity|throbbing_pain
+Migraine,severe_headache|light_sensitivity|sound_sensitivity|nausea
+Migraine,headache|vomiting|light_sensitivity|throbbing_pain
+Migraine,one_sided_headache|nausea|sound_sensitivity
+Gastroenteritis,diarrhea|vomiting|stomach_pain|nausea
+Gastroenteritis,diarrhea|stomach_cramps|nausea|mild_fever
+Gastroenteritis,vomiting|diarrhea|stomach_cramps|fatigue
+Gastroenteritis,nausea|stomach_pain|diarrhea|fever
+Tension Headache,headache|neck_pain|shoulder_tightness|stress
+Tension Headache,pressure_headache|neck_pain|fatigue|stress
+Tension Headache,headache|shoulder_tightness|stress
+Tension Headache,pressure_headache|headache|neck_pain
+Sinusitis,facial_pain|nasal_congestion|headache|thick_nasal_discharge
+Sinusitis,pressure_around_eyes|nasal_congestion|reduced_smell|headache
+Sinusitis,facial_pain|cough|nasal_congestion|thick_nasal_discharge
+Sinusitis,headache|pressure_around_eyes|nasal_congestion
